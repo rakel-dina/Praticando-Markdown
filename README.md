@@ -38,4 +38,12 @@ LISTA DE TAREFAS:
 - [x] Tempero
 - [ ] E tudo que há de bom
 
+Colocanco imagem: 
+
+<img width="120" height="107" alt="316-3162371_mojo-jojo-1-mojo-jojo" src="https://github.com/user-attachments/assets/c9e2583f-b311-46e4-9836-ee229f69f293" />
+
+COLOCANDO LINK:
+[Acesse meu GitHub](https://github.com/rakel-dina)
+
+Num | Nome | Nota
 
