@@ -45,5 +45,24 @@ Colocanco imagem:
 COLOCANDO LINK:
 [Acesse meu GitHub](https://github.com/rakel-dina)
 
-Num | Nome | Nota
+TABELA:
 
+Num | Nome | Nota
+---|---|---
+1 | Raquel | 8
+2 | Tobias | 5
+3 | Bela | 7
+
+COLOCAR COMANDO:
+
+`x = int(imput('Digite um número: ))`
+
+COLOCAR UM PROGRAMA: 
+```
+num = int(input('Digite um número: '))
+resultado = num % 2
+if resultado == 0:
+    print(f'{num} é número par.')
+else:
+    print(f'{num} é número ímpar.')
+```
