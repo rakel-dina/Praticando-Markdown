@@ -66,3 +66,5 @@ if resultado == 0:
 else:
     print(f'{num} é número ímpar.')
 ```
+🖖 🤙 coloca dois pontos : e o nome do emoji
+
