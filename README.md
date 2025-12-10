@@ -68,3 +68,5 @@ else:
 ```
 🖖 🤙 coloca dois pontos : e o nome do emoji
 🦊🌏📌
+
+
